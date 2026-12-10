@@ -1,1 +1,0 @@
-# paradigma-pemrograman-10-Khresmupu
